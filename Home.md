@@ -22,5 +22,5 @@
 * [API 명세서]
 환경 설정 가이드
 * [인프라 구조]
-* [ERD]
+* [ERD](https://github.com/BackEndSchoolPlus3th/mars-back/wiki/ERD)
 * [스타일링/전역상태 관리]
