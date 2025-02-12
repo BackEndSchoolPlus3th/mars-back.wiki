@@ -5,7 +5,7 @@
 * [Git Branch 전략](https://github.com/BackEndSchoolPlus3th/mars-back/wiki/Git-Branch-%EC%A0%84%EB%9E%B5)
 ### 기획 문서
 ---
-* [페르소나]
+* [페르소나](https://github.com/BackEndSchoolPlus3th/mars-back/wiki/%ED%8E%98%EB%A5%B4%EC%86%8C%EB%82%98)
 * [유저 시나리오 및 요구사항 도출]
 * [인수 조건]
 * [기능 명세서]
