@@ -6,7 +6,7 @@
 ### 기획 문서
 ---
 * [유저 시나리오 및 요구사항 도출](https://github.com/BackEndSchoolPlus3th/mars-back/wiki/%ED%8E%98%EB%A5%B4%EC%86%8C%EB%82%98)
-* [인수 조건]
+* [인수 조건](https://github.com/BackEndSchoolPlus3th/mars-back/wiki/%EC%9D%B8%EC%88%98-%EC%A1%B0%EA%B1%B4)
 * [기능 명세서]
 
 ### 개발 문서
