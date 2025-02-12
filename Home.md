@@ -7,7 +7,7 @@
 ---
 * [유저 시나리오 및 요구사항 도출](https://github.com/BackEndSchoolPlus3th/mars-back/wiki/%ED%8E%98%EB%A5%B4%EC%86%8C%EB%82%98)
 * [인수 조건](https://github.com/BackEndSchoolPlus3th/mars-back/wiki/%EC%9D%B8%EC%88%98-%EC%A1%B0%EA%B1%B4)
-* [요구사항 정의서] (https://github.com/BackEndSchoolPlus3th/mars-back/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EC%A0%95%EC%9D%98%EC%84%9C)
+* [요구사항 정의서](https://github.com/BackEndSchoolPlus3th/mars-back/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EC%A0%95%EC%9D%98%EC%84%9C)
 
 ### 개발 문서
 ---
