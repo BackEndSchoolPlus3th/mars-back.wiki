@@ -14,5 +14,5 @@
 
 * [기술 스택 정의](https://github.com/BackEndSchoolPlus3th/mars-back/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D-%EC%A0%95%EC%9D%98)
 * [API 명세서](https://github.com/BackEndSchoolPlus3th/mars-back/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C)
-* [인프라 구조]
+* []
 * [ERD](https://github.com/BackEndSchoolPlus3th/mars-back/wiki/ERD)
